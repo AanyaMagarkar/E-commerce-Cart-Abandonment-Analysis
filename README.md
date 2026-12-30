@@ -17,7 +17,7 @@ The analysis found an approximately **83% validated cart abandonment rate**, wit
 
 The Power BI dashboard presents key metrics related to cart abandonment, checkout conversion, session activity, and device- and country-wise abandonment patterns.
 
-![E-commerce Cart Abandonment Dashboard](E commerce Dashboard.png)
+![Power BI Dashboard](E%20commerce%20Dashboard.png)
 
 ## 📑 Table of Contents
 
